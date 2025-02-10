@@ -15,17 +15,17 @@ The rest of the URLs and queries detailed below are related to the SSPI API dire
 
 ## Delete
 This page hosts all of our delete capabilities. This allows us to remove duplicates from databases, delete specific databases (by indicator), etc.
-#### Delete URL: base URL + api/v1/delete
+#### Delete URL: API URL + /delete
 
 ## Collect / Compute
 These two functions are core to SSPI data collection and processing. Collect sends a GET request to external data source (like the World Bank) and stores the raw response in the sspi_raw_api_data database. Compute first parses and processes our locally-stored raw data, and then stores cleaned data in the sspi_clean_api_data database. There is one collect and one compute route per indicator.
-#### Collect URL: base URL + api/v1/collect/<INDICATOR_CODE>
-#### Compute URL: base URL + /compute/<INDICATOR_CODE>
+#### Collect URL: API URL + /collect/<INDICATOR_CODE>
+#### Compute URL: API URL + /compute/<INDICATOR_CODE>
 
 ## Querying SSPI Databases
 This important function allows for inspection of data (in its raw or clean form) in its respective databases.
-#### General Database Query URL: base URL + /query/<SSPI_DATABASE>
-#### By Indicator: base URL + /query/<SSPI_DATABASE>?IndicatorCode=<INDICATOR_CODE>
+#### General Database Query URL: API URL + /query/<SSPI_DATABASE>
+#### By Indicator: API URL + /query/<SSPI_DATABASE>?IndicatorCode=<INDICATOR_CODE>
 
 
 
