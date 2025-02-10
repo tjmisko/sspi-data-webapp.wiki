@@ -1,4 +1,4 @@
-Once the application is running (you've flask run), this page will guide any queries you hope to make. Below is the "base url", the server which hosts the app.
+Once the application is running (you've flask run), this page will guide any queries you hope to make. Below is the "base url" for the app.
 
 *Base URL:*  http://127.0.0.1:5000
 
