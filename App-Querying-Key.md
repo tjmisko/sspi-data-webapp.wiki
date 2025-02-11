@@ -27,5 +27,10 @@ This important function allows for inspection of data (in its raw or clean form)
 #### General Database Query URL: API URL + /query/<SSPI_DATABASE>
 #### By Indicator: API URL + /query/<SSPI_DATABASE>?IndicatorCode=<INDICATOR_CODE>
 
+## Plotting
+After you have confirmed collect and compute are working, you can plot the country scores (by indicator) on the website! Below are the steps for doing so:
+#### 1) Prepare the all local data for plotting: API URL + /production/finalize
+#### 2) Plot by indicator: base URL + /data/indicator/<INDICATOR_NAME>
+
 
 
